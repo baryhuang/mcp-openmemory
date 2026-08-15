@@ -1,3 +1,5 @@
+
+
 # MCP OpenMemory Server
 
 [![npm version](https://img.shields.io/npm/v/@peakmojo/mcp-openmemory.svg)](https://www.npmjs.com/package/@peakmojo/mcp-openmemory) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue)](https://modelcontextprotocol.io/)
@@ -82,7 +84,7 @@ Run directly using npm
 {
   "mcpServers": {
     "memory": {
-      "command": "npx",
+      "command": "node",
       "args": ["/path/to/your/repo/server.js"],
       "env": {
         "MEMORY_DB_PATH": "/path/to/your/memory.sqlite"
